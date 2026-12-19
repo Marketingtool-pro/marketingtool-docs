@@ -1,0 +1,25 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: marketingtool Docs
+  structure:
+    - type: section
+      key: section-1
+      title: Home
+      path: home
+      description: ""
+      icon: house
+      default: true
+      children:
+        - type: space
+          key: space-1
+          title: Home
+          path: home
+          default: true
+          content:
+            directory: ./home
+        - type: space
+          key: space-2
+          title: Home
+          path: untitled
+          content:
+            directory: ./home/untitled
