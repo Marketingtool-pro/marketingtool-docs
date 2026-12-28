@@ -1,3 +1,10 @@
+---
+description: >-
+  CTR tool for Google Ads: paste your click-through data and get fixes for ad
+  copy, extensions and ad formats that hold your CTR back, with predicted
+  impact.
+---
+
 # CTR Optimization Tool
 
 Improve your Google Ads click-through rates with data-driven recommendations. Analyze ad copy, extensions, and positioning to find exactly what's suppressing your CTR.

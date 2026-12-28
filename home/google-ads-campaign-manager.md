@@ -1,3 +1,10 @@
+---
+description: >-
+  Manage Google Ads campaigns in one place: Search, Display, Shopping and
+  Performance Max. Review performance, bids, ad copy and budgets with AI
+  suggestions.
+---
+
 # Google Ads Campaign Manager
 
 All-in-one Google Ads campaign management suite. Monitor performance, manage bids, optimize ad copy, and control budgets across Search, Display, Shopping, and Performance Max campaigns.

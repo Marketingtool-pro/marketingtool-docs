@@ -1,3 +1,10 @@
+---
+description: >-
+  On-page SEO check for landing pages: title, meta description, H1, keyword
+  relevance, speed and mobile, scored with fixes to lift Google Ads Quality
+  Score.
+---
+
 # On Page Seo Checker
 
 Check your landing pages for on-page SEO factors that affect Google Ads Quality Score. Analyze page titles, meta descriptions, content relevance, load speed, and mobile-friendliness.

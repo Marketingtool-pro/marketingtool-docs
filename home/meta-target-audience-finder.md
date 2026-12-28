@@ -1,3 +1,10 @@
+---
+description: >-
+  Audience targeting tool for Facebook and Instagram ads: describe your
+  business, pick a funnel stage and budget, and get AI audience ideas to test in
+  Meta.
+---
+
 # Meta Target Audience Finder
 
 AI-powered audience discovery that explores 100+ targeting opportunities, launches preset audiences built on eRFM modeling, and uses predictive analytics to identify your next best Facebook audience.
