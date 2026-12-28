@@ -1,3 +1,9 @@
+---
+description: >-
+  Facebook Ads performance grader: get a score for your ads, an analysis of what
+  holds them back and a list of fixes. Re-run it monthly to track progress.
+---
+
 # Facebook Ads Performance Grader
 
 AI-powered facebook ads performance grader.

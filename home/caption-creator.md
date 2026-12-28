@@ -1,3 +1,9 @@
+---
+description: >-
+  Caption creator for Instagram, Facebook, LinkedIn, TikTok and X: enter a post
+  topic, pick a tone and get captions with hashtags and a call to action.
+---
+
 # Caption Creator
 
 Generate engaging social media captions for any platform — Instagram, Facebook, LinkedIn, TikTok, and Twitter. AI adapts tone, length, hashtags, and CTAs to each platform's best practices automatically.

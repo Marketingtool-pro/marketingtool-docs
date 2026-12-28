@@ -1,3 +1,9 @@
+---
+description: >-
+  Meta ad launcher: combine your best creatives with ad copy to prepare Facebook
+  and Instagram ads in bulk, and turn organic posts into paid ads.
+---
+
 # Meta Ad Launcher
 
 Launch hundreds of winning Facebook and Instagram ads instantly by combining top-performing creatives with high-converting ad copy. Convert organic posts into paid ads with one click.

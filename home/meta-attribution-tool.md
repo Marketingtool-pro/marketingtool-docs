@@ -1,3 +1,9 @@
+---
+description: >-
+  Meta attribution tool: compare last click, first click, linear, time decay and
+  data-driven models to see which Facebook campaigns drive revenue.
+---
+
 # Meta Attribution Tool
 
 Multi-touch attribution modeling for Meta ads that tracks the full customer journey from first ad impression to final purchase. Understand which campaigns, ad sets, and creatives truly drive revenue.

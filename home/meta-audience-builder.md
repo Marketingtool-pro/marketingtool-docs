@@ -1,3 +1,9 @@
+---
+description: >-
+  Meta audience builder: describe your target customer and plan interest-based,
+  lookalike, custom or broad Facebook audiences, with exclusions.
+---
+
 # Meta Audience Builder
 
 Drag-and-drop Facebook audience builder that combines interests, behaviors, demographics, custom audiences, and lookalikes into precision-targeted segments. Intersect and exclude for laser-focused targeting.

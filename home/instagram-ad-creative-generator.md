@@ -1,3 +1,9 @@
+---
+description: >-
+  Instagram ad creative generator: describe your product or campaign and get
+  ideas for feed, Story, Reel and carousel ads with hooks and clear CTAs.
+---
+
 # Instagram Ad Creative Generator
 
 Generate high-converting Instagram ad creatives with AI — Feed ads, Story ads, Reel ads, and Carousel ads designed specifically for Instagram's visual-first audience with scroll-stopping hooks and clear CTAs.

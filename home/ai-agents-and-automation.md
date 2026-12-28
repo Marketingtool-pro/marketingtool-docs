@@ -1,3 +1,9 @@
+---
+description: >-
+  Guides to the AI agents and automation tools in MarketingTool.pro: workflow
+  automation, creative analysis, ad testing and branding, with inputs and tips.
+---
+
 # AI Agents & Automation
 
 Put marketing on autopilot with autonomous agents, workflow automation, creative intelligence, and branding tools.

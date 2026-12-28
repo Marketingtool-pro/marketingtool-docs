@@ -1,3 +1,9 @@
+---
+description: >-
+  Google Ads budget calculator: enter your target CPA and monthly conversion
+  goal to get a recommended daily and monthly budget with ROI projections.
+---
+
 # Google Ads Budget Calculator
 
 Calculate the right Google Ads budget for your business goals. Input your target CPA, conversion targets, and industry to get recommended daily and monthly budgets with ROI projections.

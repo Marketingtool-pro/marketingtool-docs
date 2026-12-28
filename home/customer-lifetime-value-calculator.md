@@ -1,3 +1,9 @@
+---
+description: >-
+  Customer lifetime value calculator for online stores: estimate CLV per
+  customer segment from order data and get retention ideas to increase it.
+---
+
 # Customer Lifetime Value Calculator
 
 Calculates and predicts CLV per customer segment using purchase history, then recommends retention strategies to maximize it.

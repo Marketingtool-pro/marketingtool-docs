@@ -1,3 +1,9 @@
+---
+description: >-
+  Chat with MarketBot, the AI marketing assistant in MarketingTool.pro: ask
+  marketing questions, find the right tool and understand your results.
+---
+
 # Chat with MarketBot
 
 Your in-app AI marketing assistant

@@ -1,3 +1,9 @@
+---
+description: >-
+  Guides to every Google Ads and PPC tool in MarketingTool.pro: audits, budgets,
+  bids, keywords, Quality Score and account graders, with inputs and tips.
+---
+
 # Google Ads & PPC
 
 Audit, optimize, and scale your Google Ads campaigns — budgets, bids, keywords, quality scores, and full account graders.

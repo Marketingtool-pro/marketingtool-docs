@@ -1,3 +1,9 @@
+---
+description: >-
+  Facebook ads automation tactics: scale winning ads, pause weak ones, move
+  budget and rotate ads. Pick a tactic for your campaign or ad set.
+---
+
 # Meta Automation Tactics
 
 Deploy 4 proven automation tactics used by top-tier media buyers for Facebook ads. Real-time triggers (not 15-30 minute delays) automatically scale winners, kill losers, and maximize ROAS.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Marketing budget planner: enter your total budget, goals and active channels
+  to get a suggested split across Google Ads, Meta and other channels.
+---
+
 # Marketing Budget Planner
 
 Plan your marketing budget across Google Ads, Meta, and other channels. Get data-driven allocation recommendations based on your goals, industry benchmarks, and historical performance.

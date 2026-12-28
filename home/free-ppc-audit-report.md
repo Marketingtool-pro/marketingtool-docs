@@ -1,3 +1,9 @@
+---
+description: >-
+  Free PPC audit report for Google Ads and Microsoft Ads: describe your account
+  and check structure, wasted spend, keyword conflicts and Quality Score.
+---
+
 # Free PPC Audit Report
 
 Get a free, instant PPC audit report. Analyze account structure, wasted spend, keyword conflicts, and quality score issues without any cost or commitment.

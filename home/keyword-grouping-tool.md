@@ -1,3 +1,9 @@
+---
+description: >-
+  Keyword grouping tool for Google Ads: paste your keyword list and get tightly
+  themed ad groups in a SKAG, STAG or intent-based structure.
+---
+
 # Keyword Grouping Tool
 
 Automatically group keywords into tightly themed ad groups. Build SKAG or STAG structures that maximize Quality Score and ad relevance for better CPC and conversion rates.

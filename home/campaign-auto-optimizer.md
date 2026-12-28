@@ -1,3 +1,9 @@
+---
+description: >-
+  Campaign auto optimizer: set a goal such as lower CPA or higher ROAS and how
+  often to review, then get bid, budget and ad schedule changes.
+---
+
 # Campaign Auto Optimizer
 
 Automatically optimize your campaigns based on performance data. Adjust bids, pause low performers, reallocate budgets, and update ad schedules without manual intervention.

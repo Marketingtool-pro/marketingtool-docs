@@ -1,3 +1,9 @@
+---
+description: >-
+  The MarketingTool.pro iOS and Android apps: how to install, sign in and find
+  your way around. Same tools and same account as the web app.
+---
+
 # The mobile apps
 
 The full platform on iOS and Android — identical on both

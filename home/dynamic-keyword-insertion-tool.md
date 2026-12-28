@@ -1,3 +1,9 @@
+---
+description: >-
+  Dynamic keyword insertion (DKI) tool for Google Ads: write DKI ad copy, test
+  your keywords and fallback text, and see when DKI helps or hurts.
+---
+
 # Dynamic Keyword Insertion Tool
 
 Master Dynamic Keyword Insertion (DKI) in Google Ads. Generate DKI-enabled ad copy, test fallback text, and learn when DKI helps vs hurts your campaign performance.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Keyword audit tool for Google Ads: find keywords that cost money without
+  converting, keywords that compete with each other, and Quality Score issues.
+---
+
 # Keyword Audit Tool
 
 Audit your keyword portfolio for wasted spend, cannibalization, and missed opportunities. Find keywords with high cost but no conversions, overlapping keywords, and Quality Score issues.

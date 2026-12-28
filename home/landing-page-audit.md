@@ -1,3 +1,9 @@
+---
+description: >-
+  Landing page audit for Google Ads: check page speed, mobile experience,
+  message match with your ads, form design and trust signals, with fixes.
+---
+
 # Landing Page Audit
 
 Audit your Google Ads landing pages for conversion rate optimization. Check page speed, mobile experience, message match with ads, form design, and trust signals.

@@ -1,3 +1,9 @@
+---
+description: >-
+  Ad audit tool for Google Ads: check your ads for weak copy, policy problems,
+  missing extensions and low performance, and get a list of fixes.
+---
+
 # Ad Audit Tool
 
 Audit every ad in your Google Ads account. Identify underperforming ads, policy violations, missing extensions, and ad copy issues across all campaigns with actionable fix recommendations.

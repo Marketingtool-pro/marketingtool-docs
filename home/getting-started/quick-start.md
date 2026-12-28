@@ -1,3 +1,9 @@
+---
+description: >-
+  MarketingTool.pro quick start: create your account on the web, iOS or Android,
+  set up your profile, pick a tool and run it for the first time.
+---
+
 # Quick start
 
 Everything you need to know to hit the ground running
