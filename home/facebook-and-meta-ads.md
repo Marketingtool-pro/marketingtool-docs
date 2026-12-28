@@ -1,3 +1,9 @@
+---
+description: >-
+  All 37 Facebook and Meta ads tools in MarketingTool.pro: audiences, budgets,
+  creatives, comments, reporting and attribution, each with inputs and tips.
+---
+
 # Facebook & Meta Ads
 
 Manage Meta campaigns end to end: audiences, budgets, creatives, comments, and attribution.

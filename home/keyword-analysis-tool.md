@@ -1,3 +1,10 @@
+---
+description: >-
+  Keyword analysis tool for Google Ads: review keyword performance, find
+  cannibalization, mine negative keywords and fix match types from your keyword
+  list.
+---
+
 # Keyword Analysis Tool
 
 Fast keyword insights and recommendations. Analyze keyword performance, find cannibalization issues, discover expansion opportunities, and optimize match type distribution.

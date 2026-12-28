@@ -1,3 +1,9 @@
+---
+description: >-
+  PPC budget calculator: enter your conversion target, target CPA and industry
+  to get recommended monthly and daily ad budgets with scenarios and a forecast.
+---
+
 # PPC Budget Calculator
 
 Calculate the optimal PPC budget for your goals. Enter your target CPA, desired conversions, and industry benchmarks to get recommended monthly and daily budgets with confidence ranges.

@@ -1,3 +1,10 @@
+---
+description: >-
+  Ad position analyzer for Google Ads: see how top, absolute top and lower
+  positions change your CTR, CPA and conversion rate, and find the best value
+  position.
+---
+
 # Ad Position Analyzer
 
 Analyze your ad position data to find the sweet spot between visibility and cost. Understand how position impacts CTR, CPA, and conversion rate for each campaign.

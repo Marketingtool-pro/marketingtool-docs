@@ -1,3 +1,9 @@
+---
+description: >-
+  Analyze Instagram competitors: posting frequency, content types, engagement,
+  top posts and hashtags, so you can find the topics and formats they miss.
+---
+
 # Instagram Competitor Analyzer
 
 Analyze your Instagram competitors' strategies — their posting frequency, content types, engagement patterns, top-performing posts, hashtag usage, and growth rate to find opportunities they're missing.

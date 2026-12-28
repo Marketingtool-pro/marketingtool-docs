@@ -1,3 +1,9 @@
+---
+description: >-
+  Facebook and Instagram ad cost calculator: pick your objective, daily budget,
+  industry and location to estimate Meta ad costs before you launch a campaign.
+---
+
 # Meta Ad Cost Calculator
 
 Calculate estimated Facebook and Instagram ad costs based on your target audience, placement, objective, and industry benchmarks. Plan budgets with confidence before launching campaigns.

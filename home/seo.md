@@ -1,3 +1,9 @@
+---
+description: >-
+  SEO tools in MarketingTool.pro: keyword research, clusters and intent, content
+  gaps, internal links, SERP analysis, and SEO titles and meta descriptions.
+---
+
 # SEO
 
 Research keywords, close content gaps, and generate metadata that ranks.

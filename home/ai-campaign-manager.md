@@ -1,3 +1,10 @@
+---
+description: >-
+  AI campaign manager for Google Ads: set goals, target CPA and budget for
+  Search, Shopping, Display or Performance Max and get setup and optimization
+  plans.
+---
+
 # Ai Campaign Manager
 
 AI-driven campaign management that monitors, adjusts, and optimizes your Google Ads campaigns automatically. Set goals and let AI handle bid adjustments, budget shifts, and ad rotations.

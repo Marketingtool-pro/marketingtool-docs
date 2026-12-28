@@ -1,3 +1,9 @@
+---
+description: >-
+  Grade your Google Ads account in 10 areas, including Quality Score, CTR,
+  impression share and wasted spend. Get a letter grade with a list of fixes.
+---
+
 # Google Ads Performance Grader
 
 Grade your Google Ads account performance across 10 key areas: Quality Score, click-through rate, impression share, wasted spend, long-tail keywords, and more. Get a letter grade with fixes.

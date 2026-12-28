@@ -1,3 +1,9 @@
+---
+description: >-
+  Ecommerce KPI dashboard: track AOV, customer lifetime value, ROAS, CPC and
+  bounce rate for your store, with alerts when a metric drifts and trend views.
+---
+
 # Ecommerce KPI Dashboard
 
 AI-powered dashboard tracking your top 20 ecommerce KPIs — AOV, CLV, ROAS, CPC, bounce rate — with automated alerts and trend analysis.

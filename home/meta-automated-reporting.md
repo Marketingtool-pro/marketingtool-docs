@@ -1,3 +1,10 @@
+---
+description: >-
+  Automate Facebook ads reports: schedule white-label Meta ad performance
+  reports daily, weekly or monthly with ROAS, CPA, CTR or full metrics and your
+  logo.
+---
+
 # Meta Automated Reporting
 
 Generate and distribute white-labeled ad performance reports automatically on daily, weekly, or monthly schedules. Custom metrics, branded PDFs with your logo, and team-wide distribution built in.
